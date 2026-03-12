@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# original uncompressed 3D model (use character-optimized.glb instead)
+public/character.glb
